@@ -35,7 +35,7 @@
 | 11/4/2026  | Matt |            | Spirit Island, Forest Shuffle
 | 11/11/2026 | Russ |            | It's a Wonderful World
 | 11/18/2026 |      |            | | Skip
-| 11/25/2026 |      |            | | 3p Lancashire
+| 11/25/2026 |      |            | | Matt bails (New Jersey) -> 3p Lancashire
 | 12/2/2026  | Tom
 | 12/9/2026  | Dave
 | 12/16/2026 | Matt
